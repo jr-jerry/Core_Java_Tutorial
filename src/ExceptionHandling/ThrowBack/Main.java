@@ -7,12 +7,18 @@ public class Main {
             f1();
         }catch (Exception e){
             System.out.println("Main method exception handle " );
+            throw e;
         }
         System.out.println("Main method end");
     }
     public static void f1(){
         System.out.println("f1 method start ");
         ArithmeticException e=new ArithmeticException();
-        throw e;
+        try{
+            throw e;
+        }catch (Exception e1){
+            System.out.println("f1 method exception handle " );
+            throw e1;
+        }
     }
 }
