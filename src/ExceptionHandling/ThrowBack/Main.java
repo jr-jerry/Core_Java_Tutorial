@@ -3,6 +3,7 @@ package ExceptionHandling.ThrowBack;
 public class Main {
     static void main(String[] args) {
         System.out.println("Main method start ");
+
         try{
             f1();
         }catch (Exception e){
@@ -17,6 +18,7 @@ public class Main {
         try{
             throw e;
         }catch (Exception e1){
+            e1.getMessage();
             System.out.println("f1 method exception handle " );
             throw e1;
         }
