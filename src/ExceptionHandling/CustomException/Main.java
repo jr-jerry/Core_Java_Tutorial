@@ -2,20 +2,15 @@ package ExceptionHandling.CustomException;
 
 public class Main {
     static void main(String[] args) {
-        String name="ga";
-         try{
-             if(name.length()<3){
-                 throw new InsufficientLetterNameException("Name should have minimum 3 characters");
-             }
-         }catch (InsufficientLetterNameException e){
-             System.out.println(e.getMessage());
-         }
+        System.out.println("Program started");
+        try {
+            throw new MyCompileTimeException();
+        } catch (MyCompileTimeException e) {
+            System.out.println("Handled exception "+e);
+        }
     }
 }
-/**
- * Runtime Exception --> Parent RuntimeException Class
- * CompileTime Exception -->Parent Exception Class
- */
+
 class InsufficientLetterNameException extends RuntimeException{
     public InsufficientLetterNameException(String message){
         super(message);
@@ -28,5 +23,22 @@ class Above18Exception extends RuntimeException{
     }
     public Above18Exception(String message) {
         super(message);
+    }
+}
+
+class CustomeCompileTimeException extends Exception{
+    public CustomeCompileTimeException() {
+        super();
+    }
+}
+
+class MyCustomeRuntimeException extends RuntimeException{
+    public MyCustomeRuntimeException() {
+        super();
+    }
+}
+class MyCompileTimeException extends Exception{
+    public MyCompileTimeException() {
+        super();
     }
 }
