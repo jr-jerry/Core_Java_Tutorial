@@ -5,7 +5,7 @@ import java.io.FileNotFoundException;
 public class Main {
     static void main(String[] args) {
         Parent2Class parent2Class=new Child6Class();
-        parent2Class.m2();
+//        parent2Class.m2();
     }
 }
 
@@ -23,6 +23,6 @@ class Child5Class extends Parent2Class {
 class Child6Class extends Parent2Class {
     @Override
     public void m2() {
-        throw new FileNotFoundException();
+//        throw new FileNotFoundException();
     }
 }

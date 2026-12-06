@@ -7,6 +7,10 @@ public class Main {
     static void main(String[] args) {
         IntStream intStream = IntStream.rangeClosed(11, 20);
 
-        intStream.skip(2).forEach(System.out::println);
+        Stream<Integer> stream=Stream.of(1, 2, 3, 4, 5, 6, 7, 8, 9);
+
+//        intStream.skip(2).forEach(System.out::println);
+//        stream.skip(2).map(x->x*2).forEach(System.out::println);
+        intStream.skip(5) .map(x->x*2).forEach(System.out::println);
     }
 }

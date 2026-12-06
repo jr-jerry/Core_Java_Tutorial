@@ -1,5 +1,6 @@
 package Java8Features.Stream_In_Java.Intermediate_Operations.Map_Intermediate_Operation;
 
+import java.util.function.Function;
 import java.util.stream.Stream;
 
 public class Main {

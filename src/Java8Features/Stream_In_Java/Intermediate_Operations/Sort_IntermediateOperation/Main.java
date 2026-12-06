@@ -8,8 +8,9 @@ public class Main {
          * sorted intermediate operation
          */
         Stream<Integer> stream = Stream.of(11, -2, 3, 4, 5, 16, 7,-8, 9);
+        Stream.of("AA","AB","AA","A","BA","AC","AB").sorted().forEach(System.out::println);
 
-        System.out.println(stream.sorted().toList());
+         stream.sorted().forEach(System.out::println);
 
     }
 }

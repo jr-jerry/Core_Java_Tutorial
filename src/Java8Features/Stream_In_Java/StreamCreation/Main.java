@@ -8,8 +8,9 @@ public class Main {
         /**
          * Creating a stream using Stream.of();
          */
-        Stream<Integer> stream_pipeLine_ref_var;
-        stream_pipeLine_ref_var=Stream.of(1,2,3,4,5,6);
+        Stream stream_pipeLine_ref_var;
+        stream_pipeLine_ref_var=Stream.of(1,2,3,4,"gautam",5,6);
+        stream_pipeLine_ref_var.map(String::valueOf).forEach(System.out::println);
 
         /**
          * Creating a Stream Using Static Method

@@ -16,7 +16,7 @@ public class Main {
          * Intermediate Operation
          */
         stream= Stream.of(1, 2, 3, 4, 5, 6, 7, 8, 9);
-        List<Integer> newList=stream.filter(number->number % 2 == 0).filter((number)->number>5).toList();
+        List<Integer> newList=stream.filter(number->number * 2 == 0).filter((number)->number>5).toList();
         System.out.println(newList);
     }
 }

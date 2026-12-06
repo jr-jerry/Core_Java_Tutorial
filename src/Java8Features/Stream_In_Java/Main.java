@@ -1,6 +1,7 @@
 package Java8Features.Stream_In_Java;
 
 import java.util.ArrayList;
+import java.util.List;
 import java.util.stream.Stream;
 
 public class Main {
@@ -14,6 +15,9 @@ public class Main {
         Stream<Integer> streamOfInteger=list.stream();
         streamOfInteger.forEach((data)-> System.out.println(data));
 
-        System.out.println(list.stream().filter(data->data%2==0).toList());
+       List<Integer> list2=list.stream().filter(data->data%2==0).toList();
+
+       list2.stream().map(x->x*x).forEach(System.out::println);
+        System.out.println(list2);
     }
 }
