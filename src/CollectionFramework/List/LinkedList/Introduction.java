@@ -11,6 +11,13 @@ public class Introduction {
         list.add("Banana");
         list.add("Orange");
 
+        /**
+         * Primitive DataType: int,char,long,float,double,bool
+         * Non-Primitive DataType: String,int[],Class,Character,Double,Float,Boolean
+         */
+        List<Integer> list2=new ArrayList<Integer>();
+        list2.add(1);
+
         System.out.println(list);
     }
 }
